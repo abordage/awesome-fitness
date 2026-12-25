@@ -4,7 +4,7 @@
 [![Last update](https://img.shields.io/github/last-commit/abordage/awesome-fitness?label=last%20update)](README.md)
 ![Repositories](https://img.shields.io/badge/repositories-117-06b6d4)
 [![Contributors](https://img.shields.io/github/contributors/abordage/awesome-fitness?color=blue)](https://github.com/abordage/awesome-fitness/graphs/contributors)
-![Total Stars](https://img.shields.io/badge/total%20stars-144,272-gold)
+![Total Stars](https://img.shields.io/badge/total%20stars-144,494-gold)
 [![License](https://img.shields.io/github/license/abordage/awesome-fitness)](LICENSE)
 
 **Automated. Curated. Ranked.**
@@ -38,15 +38,15 @@ Fitness apps, workouts, wearables, and training tools. This awesome list is auto
 
 ## Workout Trackers
 
-- Logs gym sets, body weight, and workout routines [DuarteSantos8/openGym](https://github.com/DuarteSantos8/openGym) ☆`27,511`
-- Tracks workouts, diet, and body weight [wger-project/wger](https://github.com/wger-project/wger) ☆`7,452`
-- Offline Android gym log [InlitX/GymMane](https://github.com/InlitX/GymMane) ☆`2,646`
-- Self-hosted fitness tracker focused on privacy [endurain-project/endurain](https://github.com/endurain-project/endurain) ☆`2,476`
-- Flutter client for wger workouts, weight, and diet [wger-project/flutter](https://github.com/wger-project/flutter) ☆`1,011`
-- Cross-platform lift log [LiamMorrow/LiftLog](https://github.com/LiamMorrow/LiftLog) ☆`629`
+- Logs gym sets, body weight, and workout routines [DuarteSantos8/openGym](https://github.com/DuarteSantos8/openGym) ☆`27,611`
+- Tracks workouts, diet, and body weight [wger-project/wger](https://github.com/wger-project/wger) ☆`7,457`
+- Offline Android gym log [InlitX/GymMane](https://github.com/InlitX/GymMane) ☆`2,650`
+- Self-hosted fitness tracker focused on privacy [endurain-project/endurain](https://github.com/endurain-project/endurain) ☆`2,478`
+- Flutter client for wger workouts, weight, and diet [wger-project/flutter](https://github.com/wger-project/flutter) ☆`1,013`
+- Cross-platform lift log [LiamMorrow/LiftLog](https://github.com/LiamMorrow/LiftLog) ☆`631`
 - Offline strength and cardio log [brandonp2412/Flex](https://github.com/brandonp2412/Flex) ☆`466`
 - Android log for body, cardio, and training [brodeurlv/fastnfitness](https://github.com/brodeurlv/fastnfitness) ☆`323`
-- Log for workouts and progress [Cawlumm/lyftr](https://github.com/Cawlumm/lyftr) ☆`388`
+- Log for workouts and progress [Cawlumm/lyftr](https://github.com/Cawlumm/lyftr) ☆`389`
 - Plans workouts, logs sets, and scores training [hasaneyldrm/logpress-public](https://github.com/hasaneyldrm/logpress-public) ☆`311`
 - Private workout tracker [LibreFitOrg/LibreFit](https://github.com/LibreFitOrg/LibreFit) ☆`267`
 - Workout journal with progressive overload plans [Iamlooker/Kenko](https://github.com/Iamlooker/Kenko) ☆`232`
@@ -56,16 +56,16 @@ Fitness apps, workouts, wearables, and training tools. This awesome list is auto
 - Logs workouts, meals, and body trends [Townzc/liftcut-tracker](https://github.com/Townzc/liftcut-tracker) ☆`67`
 ## Training Plans
 
-- Weightlifting tracker built around written programs [astashov/liftosaur](https://github.com/astashov/liftosaur) ☆`820`
+- Weightlifting tracker built around written programs [astashov/liftosaur](https://github.com/astashov/liftosaur) ☆`821`
 - Customizable Android interval timer [timer-machine/timer-machine-android](https://github.com/timer-machine/timer-machine-android) ☆`381`
 - Hypertrophy tracker with progressive overload [WhyAsh5114/MyFit](https://github.com/WhyAsh5114/MyFit) ☆`144`
 - HIIT and Tabata interval timer [a-mabe/OpenHIIT](https://github.com/a-mabe/OpenHIIT) ☆`122`
 ## Exercise Libraries
 
-- Exercises with instructions and thumbnails [hasaneyldrm/exercises-dataset](https://github.com/hasaneyldrm/exercises-dataset) ☆`24,589`
-- Public JSON set of more than 800 exercises [yuhonas/free-exercise-db](https://github.com/yuhonas/free-exercise-db) ☆`2,287`
-- Exercise illustrations and a reusable package [bryllim/workout-guide](https://github.com/bryllim/workout-guide) ☆`1,469`
-- Self-hosted exercise database API [ExerciseDB/exercisedb-api](https://github.com/ExerciseDB/exercisedb-api) ☆`796`
+- Exercises with instructions and thumbnails [hasaneyldrm/exercises-dataset](https://github.com/hasaneyldrm/exercises-dataset) ☆`24,610`
+- Public JSON set of more than 800 exercises [yuhonas/free-exercise-db](https://github.com/yuhonas/free-exercise-db) ☆`2,295`
+- Exercise illustrations and a reusable package [bryllim/workout-guide](https://github.com/bryllim/workout-guide) ☆`1,472`
+- Self-hosted exercise database API [ExerciseDB/exercisedb-api](https://github.com/ExerciseDB/exercisedb-api) ☆`797`
 - Public-domain exercise JSON [wrkout/exercises.json](https://github.com/wrkout/exercises.json) ☆`657`
 - Exercise database for app builders [RepDB/exercise-dataset](https://github.com/RepDB/exercise-dataset) ☆`210`
 - Exercise illustrations and data [everkinetic/data](https://github.com/everkinetic/data) ☆`134`
@@ -73,31 +73,31 @@ Fitness apps, workouts, wearables, and training tools. This awesome list is auto
 ## Progress
 
 - Personal running page from activity files [yihong0618/running_page](https://github.com/yihong0618/running_page) ☆`4,599`
-- Dashboard for sports and fitness files [dreeveapp/dreeve](https://github.com/dreeveapp/dreeve) ☆`2,261`
+- Dashboard for sports and fitness files [dreeveapp/dreeve](https://github.com/dreeveapp/dreeve) ☆`2,264`
 - Strava activity analysis and training progression [thomaschampagne/elevate](https://github.com/thomaschampagne/elevate) ☆`1,471`
 - GPS log viewer and analyzer for GPX, TCX, KML, and FIT [tumic0/GPXSee](https://github.com/tumic0/GPXSee) ☆`1,276`
 - Personal heatmap from GPX, TCX, FIT, and IGC [erik/derive](https://github.com/erik/derive) ☆`591`
-- Visualizes Hevy, Strong, and Lyfta logs [aree6/LiftShift](https://github.com/aree6/LiftShift) ☆`535`
+- Visualizes Hevy, Strong, and Lyfta logs [aree6/LiftShift](https://github.com/aree6/LiftShift) ☆`534`
 - Swim, bike, and run analysis [alex-hhh/ActivityLog2](https://github.com/alex-hhh/ActivityLog2) ☆`372`
 - Turns activities into contribution graphs [aspain/git-sweaty](https://github.com/aspain/git-sweaty) ☆`274`
 - Offline desktop dashboard for Garmin FIT files [arpanghosh8453/fit-dashboard](https://github.com/arpanghosh8453/fit-dashboard) ☆`270`
 - Combines Garmin, Suunto, Coros, and Wahoo exports [jimmykane/quantified-self](https://github.com/jimmykane/quantified-self) ☆`251`
 - Strava datasource for Grafana dashboards [grafana/strava-datasource](https://github.com/grafana/strava-datasource) ☆`224`
 - Local mirror of Strava activities [liskin/strava-offline](https://github.com/liskin/strava-offline) ☆`102`
-- Builds health and training reports from a Health export [RuochenLyu/apple-health-analyst](https://github.com/RuochenLyu/apple-health-analyst) ☆`65`
+- Builds health and training reports from a Health export [RuochenLyu/apple-health-analyst](https://github.com/RuochenLyu/apple-health-analyst) ☆`66`
 ## Nutrition
 
-- Private calorie tracker [simonoppowa/OpenNutriTracker](https://github.com/simonoppowa/OpenNutriTracker) ☆`3,294`
-- Barcode scanner and Open Food Facts lookup [openfoodfacts/smooth-app](https://github.com/openfoodfacts/smooth-app) ☆`1,488`
-- Android calorie and weight counter [davidhealey/waistline](https://github.com/davidhealey/waistline) ☆`765`
+- Private calorie tracker [simonoppowa/OpenNutriTracker](https://github.com/simonoppowa/OpenNutriTracker) ☆`3,297`
+- Barcode scanner and Open Food Facts lookup [openfoodfacts/smooth-app](https://github.com/openfoodfacts/smooth-app) ☆`1,489`
+- Android calorie and weight counter [davidhealey/waistline](https://github.com/davidhealey/waistline) ☆`764`
 - Privacy-focused food diary [maksimowiczm/FoodYou](https://github.com/maksimowiczm/FoodYou) ☆`644`
-- Local-first calorie and workout tracker [apoorvdarshan/fud-ai](https://github.com/apoorvdarshan/fud-ai) ☆`613`
-- Nutrition log that stays on your server [TraceApps/nutritrace](https://github.com/TraceApps/nutritrace) ☆`450`
+- Local-first calorie and workout tracker [apoorvdarshan/fud-ai](https://github.com/apoorvdarshan/fud-ai) ☆`614`
+- Nutrition log that stays on your server [TraceApps/nutritrace](https://github.com/TraceApps/nutritrace) ☆`451`
 - Personal food and nutrition journal [kcal-app/kcal](https://github.com/kcal-app/kcal) ☆`359`
-- Food, supplement, and body-weight tracker [DuarteSantos8/openNutrition](https://github.com/DuarteSantos8/openNutrition) ☆`349`
+- Food, supplement, and body-weight tracker [DuarteSantos8/openNutrition](https://github.com/DuarteSantos8/openNutrition) ☆`354`
 - Offline-first calorie and macro tracker [NathanP278/openCalory](https://github.com/NathanP278/openCalory) ☆`303`
 - Offline calorie tracker with barcode scan [brandonp2412/FitBook](https://github.com/brandonp2412/FitBook) ☆`188`
-- Self-hosted food logger [LowCarbCheck/openplate](https://github.com/LowCarbCheck/openplate) ☆`77`
+- Self-hosted food logger [LowCarbCheck/openplate](https://github.com/LowCarbCheck/openplate) ☆`78`
 - Self-hosted calorie tracker [xdpirate/calorific](https://github.com/xdpirate/calorific) ☆`96`
 - Intermittent fasting tracker [Darkrock-Studios/FastTrack](https://github.com/Darkrock-Studios/FastTrack) ☆`60`
 ## Wearables
@@ -106,9 +106,9 @@ Fitness apps, workouts, wearables, and training tools. This awesome list is auto
 <a id="wearables--garmin"></a>
 **Garmin**
 
-- Fetch Connect health data into InfluxDB and Grafana [arpanghosh8453/garmin-grafana](https://github.com/arpanghosh8453/garmin-grafana) ☆`3,588`
-- Python 3 wrapper to read and write Garmin Connect [cyberjunky/python-garminconnect](https://github.com/cyberjunky/python-garminconnect) ☆`3,356`
-- Parse Connect, FIT, Fitbit, and MS Health into SQLite [tcgoetz/GarminDB](https://github.com/tcgoetz/GarminDB) ☆`3,383`
+- Fetch Connect health data into InfluxDB and Grafana [arpanghosh8453/garmin-grafana](https://github.com/arpanghosh8453/garmin-grafana) ☆`3,587`
+- Python 3 wrapper to read and write Garmin Connect [cyberjunky/python-garminconnect](https://github.com/cyberjunky/python-garminconnect) ☆`3,357`
+- Parse Connect, FIT, Fitbit, and MS Health into SQLite [tcgoetz/GarminDB](https://github.com/tcgoetz/GarminDB) ☆`3,382`
 - Convert Peloton workouts to FIT and upload [philosowaffle/peloton-to-garmin](https://github.com/philosowaffle/peloton-to-garmin) ☆`360`
 
 <a id="wearables--amazfitzepp"></a>
@@ -117,7 +117,7 @@ Fitness apps, workouts, wearables, and training tools. This awesome list is auto
 - Exports Mi Fit and Zepp workout data [rolandsz/Mi-Fit-and-Zepp-workout-exporter](https://github.com/rolandsz/Mi-Fit-and-Zepp-workout-exporter) ☆`222`
 - Amazfit companion for Sailfish OS [piggz/harbour-amazfish](https://github.com/piggz/harbour-amazfish) ☆`138`
 - Syncs Mi Fitness to Health Connect and Apple Health [ilyasaftr/better-mi-fitness-sync](https://github.com/ilyasaftr/better-mi-fitness-sync) ☆`105`
-- Local companion for the Amazfit Helio Strap [sayed0am/unstrap](https://github.com/sayed0am/unstrap) ☆`66`
+- Local companion for the Amazfit Helio Strap [sayed0am/unstrap](https://github.com/sayed0am/unstrap) ☆`67`
 
 <a id="wearables--apple"></a>
 **Apple**
@@ -125,19 +125,19 @@ Fitness apps, workouts, wearables, and training tools. This awesome list is auto
 - Queries a Health CSV export over MCP [neiltron/apple-health-mcp](https://github.com/neiltron/apple-health-mcp) ☆`583`
 - Stores Health Auto Export uploads for dashboards [irvinlim/apple-health-ingester](https://github.com/irvinlim/apple-health-ingester) ☆`117`
 - Parses and plots Apple Health export metrics [alxdrcirilo/apple-health-parser](https://github.com/alxdrcirilo/apple-health-parser) ☆`105`
-- Builds a local dashboard from Health and Whoop exports [sandseb123/Leo-Health-Core](https://github.com/sandseb123/Leo-Health-Core) ☆`97`
+- Builds a local dashboard from Health and Whoop exports [sandseb123/Leo-Health-Core](https://github.com/sandseb123/Leo-Health-Core) ☆`98`
 - Extracts an Apple Health export into CSV files [leecdiang/Apple-Health-Pro](https://github.com/leecdiang/Apple-Health-Pro) ☆`89`
-- Parses Health exports into local SQLite [BRO3886/healthsync](https://github.com/BRO3886/healthsync) ☆`75`
-- Syncs Apple Health to a computer for local queries [roian6/apple-health-ai-bridge](https://github.com/roian6/apple-health-ai-bridge) ☆`52`
+- Parses Health exports into local SQLite [BRO3886/healthsync](https://github.com/BRO3886/healthsync) ☆`76`
+- Syncs Apple Health to a computer for local queries [roian6/apple-health-ai-bridge](https://github.com/roian6/apple-health-ai-bridge) ☆`54`
 
 <a id="wearables--platforms"></a>
 **Platforms**
 
-- Unifies wearable health data behind one API [the-momentum/open-wearables](https://github.com/the-momentum/open-wearables) ☆`2,927`
-- Local app for WHOOP and Polar Loop straps [OpenStrap/edge](https://github.com/OpenStrap/edge) ☆`1,199`
+- Unifies wearable health data behind one API [the-momentum/open-wearables](https://github.com/the-momentum/open-wearables) ☆`2,929`
+- Local app for WHOOP and Polar Loop straps [OpenStrap/edge](https://github.com/OpenStrap/edge) ☆`1,214`
 - Imports Huawei Health activities into Strava [CTHRU/Hitrava](https://github.com/CTHRU/Hitrava) ☆`442`
 - REST bridge over Android Health Connect [ShuchirJ/HCGateway](https://github.com/ShuchirJ/HCGateway) ☆`421`
-- Exports Health Connect data to a webhook [owen282000/life-dashboard-companion-app](https://github.com/owen282000/life-dashboard-companion-app) ☆`148`
+- Exports Health Connect data to a webhook [owen282000/life-dashboard-companion-app](https://github.com/owen282000/life-dashboard-companion-app) ☆`149`
 - Self-hosted aggregator for health platforms [soma-intelligence/open-health-sync](https://github.com/soma-intelligence/open-health-sync) ☆`98`
 ## Heart Rate & Sensors
 
@@ -146,43 +146,43 @@ Fitness apps, workouts, wearables, and training tools. This awesome list is auto
 - Bridges ANT+ sensors to Bluetooth LE [starryalley/CSC_BLE_Bridge](https://github.com/starryalley/CSC_BLE_Bridge) ☆`78`
 ## Sleep & Recovery
 
-- Watch recovery, strain, and sleep [0xCodez/pulsr](https://github.com/0xCodez/pulsr) ☆`234`
+- Watch recovery, strain, and sleep [0xCodez/pulsr](https://github.com/0xCodez/pulsr) ☆`235`
 - Local iPhone companion for a WHOOP 4.0 strap [adidshaft/atria](https://github.com/adidshaft/atria) ☆`160`
 - Readiness tracker for Fitbit Air data [Luraxx/pulse](https://github.com/Luraxx/pulse) ☆`71`
 ## Scales & Vitals
 
-- Weight and body metrics with Bluetooth scales [oliexdev/openScale](https://github.com/oliexdev/openScale) ☆`2,757`
-- Syncs Withings weight and blood pressure [jaroslawhartman/withings-sync](https://github.com/jaroslawhartman/withings-sync) ☆`707`
+- Weight and body metrics with Bluetooth scales [oliexdev/openScale](https://github.com/oliexdev/openScale) ☆`2,761`
+- Syncs Withings weight and blood pressure [jaroslawhartman/withings-sync](https://github.com/jaroslawhartman/withings-sync) ☆`708`
 - Calculates body composition from scale readings [dckiller51/bodymiscale](https://github.com/dckiller51/bodymiscale) ☆`360`
 - Syncs Xiaomi scale and Omron blood pressure to Connect [RobertWojtowicz/export2garmin](https://github.com/RobertWojtowicz/export2garmin) ☆`276`
-- BLE scale bridge to Connect, Strava, MQTT, and files [KristianP26/ble-scale-sync](https://github.com/KristianP26/ble-scale-sync) ☆`248`
+- BLE scale bridge to Connect, Strava, MQTT, and files [KristianP26/ble-scale-sync](https://github.com/KristianP26/ble-scale-sync) ☆`249`
 - Exports Mi Scale body composition to Connect [lswiderski/mi-scale-exporter](https://github.com/lswiderski/mi-scale-exporter) ☆`245`
 - Moves scale data between device ecosystems [AlexxIT/SmartScaleConnect](https://github.com/AlexxIT/SmartScaleConnect) ☆`175`
 - Live dashboard for Mi Scale 2 weigh-ins [BrOrlandi/miscale-dashboard](https://github.com/BrOrlandi/miscale-dashboard) ☆`64`
 ## Coaching
 
-- Coaching platform with plans and exercises [Snouzy/workout-cool](https://github.com/Snouzy/workout-cool) ☆`8,759`
-- AI coach over training, food, and sleep [thetahealth/ironm](https://github.com/thetahealth/ironm) ☆`625`
+- Coaching platform with plans and exercises [Snouzy/workout-cool](https://github.com/Snouzy/workout-cool) ☆`8,760`
+- AI coach over training, food, and sleep [thetahealth/ironm](https://github.com/thetahealth/ironm) ☆`644`
 - Gym, studio, and club management [lubusIN/gymie](https://github.com/lubusIN/gymie) ☆`526`
-- Pose estimation, rep counting, and form checks [yo-WASSUP/Good-GYM](https://github.com/yo-WASSUP/Good-GYM) ☆`445`
-- Endurance coaching workflow on top of Claude [felixrieseberg/claude-coach](https://github.com/felixrieseberg/claude-coach) ☆`270`
+- Pose estimation, rep counting, and form checks [yo-WASSUP/Good-GYM](https://github.com/yo-WASSUP/Good-GYM) ☆`446`
+- Endurance coaching workflow on top of Claude [felixrieseberg/claude-coach](https://github.com/felixrieseberg/claude-coach) ☆`271`
 - Self-hosted tracker with a model coach [gymcoach-app/gymcoach](https://github.com/gymcoach-app/gymcoach) ☆`215`
-- Endurance platform for coaches and athletes [openathleteorg/openathlete](https://github.com/openathleteorg/openathlete) ☆`203`
+- Endurance platform for coaches and athletes [openathleteorg/openathlete](https://github.com/openathleteorg/openathlete) ☆`204`
 - Endurance coaching with Intervals.icu [CrankAddict/section-11](https://github.com/CrankAddict/section-11) ☆`175`
-- Open AI coach and fitness dashboard [watt-mind/coach](https://github.com/watt-mind/coach) ☆`116`
+- Open AI coach and fitness dashboard [watt-mind/coach](https://github.com/watt-mind/coach) ☆`117`
 ## Habits
 
 - Private body-weight diary [QuantumPhysique/trale](https://github.com/QuantumPhysique/trale) ☆`266`
-- Private step tracker [sidhant947/Path](https://github.com/sidhant947/Path) ☆`63`
+- Private step tracker [sidhant947/Path](https://github.com/sidhant947/Path) ☆`64`
 ## Sports
 
 - Self-hosted trail database for hikes and rides [open-wanderer/wanderer](https://github.com/open-wanderer/wanderer) ☆`4,116`
 - Performance software for cyclists, runners, and coaches [GoldenCheetah/GoldenCheetah](https://github.com/GoldenCheetah/GoldenCheetah) ☆`2,281`
-- Workout log with maps and statistics [jovandeginste/workout-tracker](https://github.com/jovandeginste/workout-tracker) ☆`1,264`
+- Workout log with maps and statistics [jovandeginste/workout-tracker](https://github.com/jovandeginste/workout-tracker) ☆`1,265`
 - Log of runs, rides, and other outdoor activities [SamR1/FitTrackee](https://github.com/SamR1/FitTrackee) ☆`1,182`
-- Android run tracker [jonasoreland/runnerup](https://github.com/jonasoreland/runnerup) ☆`977`
-- Privacy-oriented outdoor tracker [timfraedrich/OutRun](https://github.com/timfraedrich/OutRun) ☆`886`
-- GPS track recorder for phone and watch [merlos/iOS-Open-GPX-Tracker](https://github.com/merlos/iOS-Open-GPX-Tracker) ☆`727`
+- Android run tracker [jonasoreland/runnerup](https://github.com/jonasoreland/runnerup) ☆`978`
+- Privacy-oriented outdoor tracker [timfraedrich/OutRun](https://github.com/timfraedrich/OutRun) ☆`887`
+- GPS track recorder for phone and watch [merlos/iOS-Open-GPX-Tracker](https://github.com/merlos/iOS-Open-GPX-Tracker) ☆`728`
 - Catalogs rock climbing routes [OpenBeta/open-tacos](https://github.com/OpenBeta/open-tacos) ☆`249`
 - iPhone cycling tracker that saves rides to Apple Health [AnthonyH93/GoCycling](https://github.com/AnthonyH93/GoCycling) ☆`217`
 - Builds a route that covers every street [matejker/everystreet](https://github.com/matejker/everystreet) ☆`133`
@@ -201,40 +201,41 @@ Fitness apps, workouts, wearables, and training tools. This awesome list is auto
 
 > The most starred projects in this list, sorted by GitHub stars.
 
-1. Logs gym sets, body weight, and workout routines [DuarteSantos8/openGym](https://github.com/DuarteSantos8/openGym) ☆`27,511`
-1. Exercises with instructions and thumbnails [hasaneyldrm/exercises-dataset](https://github.com/hasaneyldrm/exercises-dataset) ☆`24,589`
-1. Coaching platform with plans and exercises [Snouzy/workout-cool](https://github.com/Snouzy/workout-cool) ☆`8,759`
-1. Tracks workouts, diet, and body weight [wger-project/wger](https://github.com/wger-project/wger) ☆`7,452`
+1. Logs gym sets, body weight, and workout routines [DuarteSantos8/openGym](https://github.com/DuarteSantos8/openGym) ☆`27,611`
+1. Exercises with instructions and thumbnails [hasaneyldrm/exercises-dataset](https://github.com/hasaneyldrm/exercises-dataset) ☆`24,610`
+1. Coaching platform with plans and exercises [Snouzy/workout-cool](https://github.com/Snouzy/workout-cool) ☆`8,760`
+1. Tracks workouts, diet, and body weight [wger-project/wger](https://github.com/wger-project/wger) ☆`7,457`
 1. Personal running page from activity files [yihong0618/running_page](https://github.com/yihong0618/running_page) ☆`4,599`
 1. Self-hosted trail database for hikes and rides [open-wanderer/wanderer](https://github.com/open-wanderer/wanderer) ☆`4,116`
-1. Fetch Connect health data into InfluxDB and Grafana [arpanghosh8453/garmin-grafana](https://github.com/arpanghosh8453/garmin-grafana) ☆`3,588`
-1. Parse Connect, FIT, Fitbit, and MS Health into SQLite [tcgoetz/GarminDB](https://github.com/tcgoetz/GarminDB) ☆`3,383`
-1. Python 3 wrapper to read and write Garmin Connect [cyberjunky/python-garminconnect](https://github.com/cyberjunky/python-garminconnect) ☆`3,356`
-1. Private calorie tracker [simonoppowa/OpenNutriTracker](https://github.com/simonoppowa/OpenNutriTracker) ☆`3,294`
-1. Unifies wearable health data behind one API [the-momentum/open-wearables](https://github.com/the-momentum/open-wearables) ☆`2,927`
-1. Weight and body metrics with Bluetooth scales [oliexdev/openScale](https://github.com/oliexdev/openScale) ☆`2,757`
-1. Offline Android gym log [InlitX/GymMane](https://github.com/InlitX/GymMane) ☆`2,646`
-1. Self-hosted fitness tracker focused on privacy [endurain-project/endurain](https://github.com/endurain-project/endurain) ☆`2,476`
-1. Public JSON set of more than 800 exercises [yuhonas/free-exercise-db](https://github.com/yuhonas/free-exercise-db) ☆`2,287`
+1. Fetch Connect health data into InfluxDB and Grafana [arpanghosh8453/garmin-grafana](https://github.com/arpanghosh8453/garmin-grafana) ☆`3,587`
+1. Parse Connect, FIT, Fitbit, and MS Health into SQLite [tcgoetz/GarminDB](https://github.com/tcgoetz/GarminDB) ☆`3,382`
+1. Python 3 wrapper to read and write Garmin Connect [cyberjunky/python-garminconnect](https://github.com/cyberjunky/python-garminconnect) ☆`3,357`
+1. Private calorie tracker [simonoppowa/OpenNutriTracker](https://github.com/simonoppowa/OpenNutriTracker) ☆`3,297`
+1. Unifies wearable health data behind one API [the-momentum/open-wearables](https://github.com/the-momentum/open-wearables) ☆`2,929`
+1. Weight and body metrics with Bluetooth scales [oliexdev/openScale](https://github.com/oliexdev/openScale) ☆`2,761`
+1. Offline Android gym log [InlitX/GymMane](https://github.com/InlitX/GymMane) ☆`2,650`
+1. Self-hosted fitness tracker focused on privacy [endurain-project/endurain](https://github.com/endurain-project/endurain) ☆`2,478`
+1. Public JSON set of more than 800 exercises [yuhonas/free-exercise-db](https://github.com/yuhonas/free-exercise-db) ☆`2,295`
 1. Performance software for cyclists, runners, and coaches [GoldenCheetah/GoldenCheetah](https://github.com/GoldenCheetah/GoldenCheetah) ☆`2,281`
-1. Dashboard for sports and fitness files [dreeveapp/dreeve](https://github.com/dreeveapp/dreeve) ☆`2,261`
-1. Barcode scanner and Open Food Facts lookup [openfoodfacts/smooth-app](https://github.com/openfoodfacts/smooth-app) ☆`1,488`
+1. Dashboard for sports and fitness files [dreeveapp/dreeve](https://github.com/dreeveapp/dreeve) ☆`2,264`
+1. Barcode scanner and Open Food Facts lookup [openfoodfacts/smooth-app](https://github.com/openfoodfacts/smooth-app) ☆`1,489`
+1. Exercise illustrations and a reusable package [bryllim/workout-guide](https://github.com/bryllim/workout-guide) ☆`1,472`
 1. Strava activity analysis and training progression [thomaschampagne/elevate](https://github.com/thomaschampagne/elevate) ☆`1,471`
-1. Exercise illustrations and a reusable package [bryllim/workout-guide](https://github.com/bryllim/workout-guide) ☆`1,469`
 1. GPS log viewer and analyzer for GPX, TCX, KML, and FIT [tumic0/GPXSee](https://github.com/tumic0/GPXSee) ☆`1,276`
-1. Workout log with maps and statistics [jovandeginste/workout-tracker](https://github.com/jovandeginste/workout-tracker) ☆`1,264`
-1. Local app for WHOOP and Polar Loop straps [OpenStrap/edge](https://github.com/OpenStrap/edge) ☆`1,199`
+1. Workout log with maps and statistics [jovandeginste/workout-tracker](https://github.com/jovandeginste/workout-tracker) ☆`1,265`
+1. Local app for WHOOP and Polar Loop straps [OpenStrap/edge](https://github.com/OpenStrap/edge) ☆`1,214`
 1. Log of runs, rides, and other outdoor activities [SamR1/FitTrackee](https://github.com/SamR1/FitTrackee) ☆`1,182`
-1. Flutter client for wger workouts, weight, and diet [wger-project/flutter](https://github.com/wger-project/flutter) ☆`1,011`
+1. Flutter client for wger workouts, weight, and diet [wger-project/flutter](https://github.com/wger-project/flutter) ☆`1,013`
 
 
 ---
 
-## 🌱 1 rising
+## 🌱 2 rising
 
 > Updated in the last two months, and still under the star threshold. Newest first.
 
 1. Computes WHO Asia-Pacific BMI, TDEE, and daily macros [healthvietnam/healthvietnam.com](https://github.com/healthvietnam/healthvietnam.com) ☆`7`
+1. Generates 4, 8 or 12 week HYROX plans by level and days [KEithwy1030/hyrox-training-plan](https://github.com/KEithwy1030/hyrox-training-plan) ☆`0`
 
 
 
