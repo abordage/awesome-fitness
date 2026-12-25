@@ -45,6 +45,8 @@ categories:
   - name: Training Plans
     description: "Programs, progression, and interval timers"
     repos:
+      - url: https://github.com/KEithwy1030/hyrox-training-plan
+        description: "Generates 4, 8 or 12 week HYROX plans by level and days"
       - url: https://github.com/astashov/liftosaur
         description: "Weightlifting tracker built around written programs"
       - url: https://github.com/WhyAsh5114/MyFit
