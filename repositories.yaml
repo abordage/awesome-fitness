@@ -41,6 +41,8 @@ categories:
         description: "Gym tracker with Wear OS workouts"
       - url: https://github.com/Townzc/liftcut-tracker
         description: "Logs workouts, meals, and body trends"
+      - url: https://github.com/sellthenews/mojtrening
+        description: "Logs gym sets with 3D exercise demos and muscle recovery"
 
   - name: Training Plans
     description: "Programs, progression, and interval timers"
