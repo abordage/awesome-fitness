@@ -233,6 +233,8 @@ categories:
         description: "Local iPhone companion for a WHOOP 4.0 strap"
       - url: https://github.com/Luraxx/pulse
         description: "Readiness tracker for Fitbit Air data"
+      - url: https://github.com/workblock100/whoop-mcp
+        description: "Reads WHOOP recovery and sleep for MCP clients (unofficial)"
 
   - name: Scales & Vitals
     description: "Scales, body composition, and blood pressure"
