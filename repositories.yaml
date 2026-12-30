@@ -79,6 +79,8 @@ categories:
         description: "Exercise illustrations and data"
       - url: https://github.com/exercemus/exercises
         description: "Curated exercise list"
+      - url: https://github.com/mufayed/exercise-list
+        description: "Exercise names, muscles, equipment, and level as JSON and CSV"
 
   - name: Progress
     description: "Dashboards, analysis, and activity visualization"
