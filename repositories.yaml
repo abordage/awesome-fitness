@@ -82,7 +82,7 @@ categories:
       - url: https://github.com/mufayed/exercise-list
         description: "Exercise names, muscles, equipment, and level as JSON and CSV"
       - url: https://github.com/JakhongirIzzatullaev/muscleframes
-        description: "Looping exercise animations with highlighted muscles"
+        description: "Exercise animations with highlighted muscles"
 
   - name: Progress
     description: "Dashboards, analysis, and activity visualization"
